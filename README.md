@@ -2,23 +2,26 @@
 
 ## Windows
 
-[<img src="images/windows-x64-download.svg" alt="Clicker Desktop for Windows x64" width="164" height="36"/>](https://github.com/victorkifer/clicker/releases/download/v3.1.0/ClickerDesktop-3.1.0-Windows-x64.exe)
-[<img src="images/windows-arm64-download.svg" alt="Clicker Desktop for Windows Arm64" width="164" height="36"/>](https://github.com/victorkifer/clicker/releases/download/v3.1.0/ClickerDesktop-3.1.0-Windows-arm64.exe)
+[<img src="images/windows-x64-download.svg" alt="Clicker Desktop for Windows x64" width="164" height="36"/>](https://viktorkifer.netlify.app/get/clicker-desktop/windows-x64)
+[<img src="images/windows-arm64-download.svg" alt="Clicker Desktop for Windows Arm64" width="164" height="36"/>](https://viktorkifer.netlify.app/get/clicker-desktop/windows-arm64)
 
 *Not sure? Check Settings → System → About → System type.*
 
 ## macOS
 
-[<img src="images/mac-x64-download.svg" alt="Clicker Desktop for Mac (Intel)" width="164" height="36"/>](https://github.com/victorkifer/clicker/releases/download/v3.1.0/ClickerDesktop-3.1.0-Mac-x64.dmg)
-[<img src="images/mac-arm64-download.svg" alt="Clicker Desktop for Mac (Apple Silicon)" width="164" height="36"/>](https://github.com/victorkifer/clicker/releases/download/v3.1.0/ClickerDesktop-3.1.0-Mac-aarch64.dmg)
+[<img src="images/mac-x64-download.svg" alt="Clicker Desktop for Mac (Intel)" width="164" height="36"/>](https://viktorkifer.netlify.app/get/clicker-desktop/mac-x64)
+[<img src="images/mac-arm64-download.svg" alt="Clicker Desktop for Mac (Apple Silicon)" width="164" height="36"/>](https://viktorkifer.netlify.app/get/clicker-desktop/mac-arm64)
 
 *Not sure? Check  Apple menu → About This Mac → Chip.*
 
 ## Linux
 
-[<img src="images/linux-x64-download.svg" alt="Clicker Desktop for Linux x64" width="164" height="36"/>](https://github.com/victorkifer/clicker/releases/download/v3.1.0/ClickerDesktop-3.1.0-Linux-x64.tar.gz)
+[<img src="images/linux-x64-download.svg" alt="Clicker Desktop for Linux x64" width="164" height="36"/>](https://viktorkifer.netlify.app/get/clicker-desktop/linux-x64)
+[<img src="images/linux-arm64-download.svg" alt="Clicker Desktop for Linux Arm64" width="164" height="36"/>](https://viktorkifer.netlify.app/get/clicker-desktop/linux-arm64)
 
-All builds are also available on the [releases page](https://github.com/victorkifer/clicker/releases/latest).
+*Not sure? Run `uname -m`: `aarch64` means Arm64.*
+
+Not sure which one you need? The [downloads page](https://viktorkifer.netlify.app/clicker/downloads/) recommends one for your computer. All builds are also on the [releases page](https://github.com/victorkifer/clicker/releases/latest), and help is on the [support site](https://viktorkifer.netlify.app/clicker/support/).
 
 # Clicker Mobile
 
